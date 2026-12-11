@@ -24,6 +24,14 @@ jobs:
         node-version: 'lts/*'
         cache: 'yarn'
 
+    - name: Installation de Dart Sass
+      run: |
+        curl -LJO https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-linux-x64.tar.gz \
+        && tar -xf dart-sass-1.109.0-linux-x64.tar.gz \
+        && cp -r dart-sass/* /usr/local/bin \
+        && rm -rf dart-sass* \
+        && sass --embedded --version
+
     - name: Installation des dépendances JavaScript
       run: yarn install
 
