@@ -31,6 +31,6 @@ allowed_domains:
   - "peertube.fr"
   - "tally.so"
   - "www.google.com"
-  - "www.figma.com"
   - "www.fablabimagesloiretaines.fr"
+  - "www.figma.com"
   - "mviewer.sig.rennesmetropole.fr"
